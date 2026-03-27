@@ -6,6 +6,22 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A Next.js 16.2.1 application using React 19, TypeScript, and Tailwind CSS v4 with Clerk authentication integration.
 
+## CRITICAL: Documentation-First Development
+
+**BEFORE writing ANY code, ALWAYS consult the relevant documentation files in the `/docs` directory.**
+
+This project maintains strict coding standards documented in `/docs`. You MUST:
+
+1. **Read the relevant `/docs` file first** before generating any code
+2. **Follow the standards exactly** as specified in the documentation
+3. **Never deviate** from documented patterns and conventions
+
+### Current Documentation Files
+
+- `/docs/ui.md` - UI component standards (shadcn/ui only, date formatting)
+
+**Failure to consult documentation will result in code that violates project standards.**
+
 ## Development Commands
 
 ```bash
