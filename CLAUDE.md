@@ -19,6 +19,7 @@ This project maintains strict coding standards documented in `/docs`. You MUST:
 ### Current Documentation Files
 
 - `/docs/ui.md` - UI component standards (shadcn/ui only, date formatting)
+- `/docs/data-fetching.md` - Data fetching standards (Server Components, /data helpers, security)
 
 **Failure to consult documentation will result in code that violates project standards.**
 
